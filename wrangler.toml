@@ -1,0 +1,8 @@
+name = "build-my-list-worker"
+main = "./src/workers/mylists-worker.ts"
+compatibility_date = "2026-01-12"
+
+[env.production]
+account_id = "" # set your Cloudflare account id
+route = ""
+zone_id = ""
